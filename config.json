@@ -1,0 +1,7 @@
+{
+    "webhook_url": "",
+    "tokens": [],
+    "concurrency": 25,
+    "timeout": 10,
+    "delay": 3.0
+}
